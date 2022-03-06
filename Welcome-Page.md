@@ -9,6 +9,9 @@ Ghost Pilots is a shoot'em up arcade game released in 1991 by SNK. The gameplay 
 Roger Llanes Sayrol: Coding, Art&Audio, CEO
 
 Ogylandy Yespagambetov: Coding, Management, UI&Design, CEO
+### Group Photo
+
+
 
 ### Index
 
