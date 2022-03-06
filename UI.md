@@ -18,7 +18,7 @@
 
 ***
 # CUSTOM SPRITES
-![](https://media.discordapp.net/attachments/258661801749774336/950117493761007646/UI.png)
+![](https://media.discordapp.net/attachments/258661801749774336/950158198311108659/unknown.png)
 ![](https://media.discordapp.net/attachments/258661801749774336/950117497300979822/Untitled-1.png)
 
 ***
