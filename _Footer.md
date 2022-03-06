@@ -1,0 +1,8 @@
+# Ghost Pilots by ROGA Studio
+![](https://www.retroplace.com/pics/neo/packshots/38159--ghost-pilots.png)
+### Description
+Ghost Pilots is a vertically scrolling shoot 'em up arcade game released in 1991 by SNK. The gameplay is straightforward with elements similar to that of Capcom's 194X games. Unlike most scrolling shooters, the vehicle is a seaplane instead of a spaceship or airplane.
+
+In World War II, an ambitious Nazi general sends his forces against the Allies. Two freelance ace pilots Tom Phillips and Charlie Stingley nicknamed "Ghost Pilots", set off in their seaplanes to combat the Axis forces head on.
+
+
