@@ -2,7 +2,7 @@
 
 
 
-[imagen_2022-03-06_191932](https://user-images.githubusercontent.com/100405434/156936512-eb650622-28c2-4416-9d53-a35ead58190a.png)
+![imagen_2022-03-06_191932](https://user-images.githubusercontent.com/100405434/156936512-eb650622-28c2-4416-9d53-a35ead58190a.png)
 
 ![imagen_2022-03-06_192148](https://user-images.githubusercontent.com/100405434/156936591-5be37d59-7848-409f-bcc0-44d5b81e366d.png)
 
