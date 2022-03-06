@@ -8,4 +8,4 @@
 
 [Audio](https://github.com/Oga29/ROGAStudio-GhostPilots/wiki/AUDIO)
 
-Art
+[ART](https://github.com/Oga29/ROGAStudio-GhostPilots/wiki/ART)
