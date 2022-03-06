@@ -2,7 +2,7 @@
 
 General analysis 
 
-Design 
+[Design](https://github.com/Oga29/ROGAStudio-GhostPilots/wiki/Design)
 
 UI
 
