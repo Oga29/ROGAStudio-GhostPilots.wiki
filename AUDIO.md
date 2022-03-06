@@ -25,3 +25,22 @@
 
 
 # Effects
+
+Efecto de la alarma que se escucha en la animación de insert coin: [Alarma](https://drive.google.com/file/d/1_W9QHGck4DEjfs9c9AAQtIY4Lxxs8vgu/view?usp=sharing)
+
+Efecto del Contador de el selector de bombas: [Contador](https://drive.google.com/file/d/1ExCYfeRYK7Ef0r1nfAOAynsPEryew1Ey/view?usp=sharing)
+
+Efecto que se escucha al seleccionar una bomba: [Selector](https://drive.google.com/file/d/131wK8BOzAe0UYAAUEJyQD-eSpL67w-Dn/view?usp=sharing)
+
+Efecto que se escucha al disparar normal: [Disparo](https://drive.google.com/file/d/1QhD2TXqJ1uTrIM8E5qMU3PT5Ey8cJQ2i/view?usp=sharing)
+
+Efecto de la explosión de un barco enemigo: [Explosión barco](https://drive.google.com/file/d/1fZGjBf5F49A3BpiMlSucagsE_Auce8VK/view?usp=sharing)
+
+Efecto de la explosión de un avión enemigo: [Explosión avión enemigo](https://drive.google.com/file/d/1VszoKo5xZ3Yzho-JtaOw0EzSSMx8hT6S/view?usp=sharing)
+
+Efecto de la explosión de un tanque enemigo: [Explosión tanque enemigo](https://drive.google.com/file/d/1xPaC0SR2Ieg6ldZrR6lVF7lHZviKCAuX/view?usp=sharing)
+
+Efecto que se escucha al coger una de las letras que aparecen de vez en cuando en la pantalla: [Letra](https://drive.google.com/file/d/19CUr_LAwLv_kYhnz2VOYo49u_Dhb4nQ4/view?usp=sharing)
+
+
+
