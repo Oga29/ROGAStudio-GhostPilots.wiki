@@ -1,6 +1,9 @@
 # Plot
 In World War II, an ambitious Nazi general sends his forces against the Allies. Two freelance ace pilots Tom Phillips and Charlie Stingley nicknamed "Ghost Pilots", set off in their seaplanes to combat the Axis forces head on.
 
+# Difficulty
+There is not difficulty option.
+
 # GamePlay
 
 Before starting a stage, the player must choose one of two bomb types. In one of the two stages after the first, the player also has the option to choose a third unique bomb type (napalm bomb in the land strike stage and air mines in the air strike stage). At the start of the game a player starts with three bombs and can collect up to a maximum of nine bombs. In a two-player game, both players cannot choose the same bomb type.
