@@ -11,9 +11,11 @@ En cuanto al color y las animaciones, en primer lugar podemos ver que utilizan u
 Cabe recalcar que no hemos podido encontrar por ningún sitio ni los Sprites ni los Tilesets así que hemos ido cogiendo del juego capturas y retallándolas para poder hacer esta parte. Espero que lo tengáis en cuenta, gracias.
 
 Sprites
+
 ![sprites](https://user-images.githubusercontent.com/100405434/156944647-104a3cf0-de19-4c5e-862c-e6328ff5a025.png)
 
 Tilesets
+
 ![tileset](https://user-images.githubusercontent.com/100405434/156944671-9118dd22-4fe4-4c6c-9653-7e26435ec466.png)
 
 
