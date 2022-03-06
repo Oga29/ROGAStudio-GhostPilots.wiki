@@ -11,4 +11,17 @@ Roger Llanes Sayrol: Coding, Art&Audio, CEO
 
 Ogylandy Yespagambetov: Coding, Management, UI&Design, CEO
 
+### Index
+
+[Welcome Page](https://github.com/Oga29/ROGAStudio-GhostPilots/wiki/Welcome-Page)
+
+[General Analysis](https://github.com/Oga29/ROGAStudio-GhostPilots/wiki/General-analysis)
+
+[Design](https://github.com/Oga29/ROGAStudio-GhostPilots/wiki/Design)
+
+[UI](https://github.com/Oga29/ROGAStudio-GhostPilots/wiki/UI)
+
+[Audio](https://github.com/Oga29/ROGAStudio-GhostPilots/wiki/AUDIO)
+
+[Art](https://github.com/Oga29/ROGAStudio-GhostPilots/wiki/ART)
 
