@@ -5,4 +5,10 @@ Ghost Pilots is a vertically scrolling shoot 'em up arcade game released in 1991
 
 In World War II, an ambitious Nazi general sends his forces against the Allies. Two freelance ace pilots Tom Phillips and Charlie Stingley nicknamed "Ghost Pilots", set off in their seaplanes to combat the Axis forces head on.
 
+### Group Members
+
+Roger Llanes Sayrol: Coding, Art&Audio, CEO
+
+Ogylandy Yespagambetov: Coding, Management, UI&Design, CEO
+
 
