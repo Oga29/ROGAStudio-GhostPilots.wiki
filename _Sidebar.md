@@ -6,6 +6,6 @@
 
 [UI](https://github.com/Oga29/ROGAStudio-GhostPilots/wiki/UI)
 
-Audio 
+[Audio](https://github.com/Oga29/ROGAStudio-GhostPilots/wiki/AUDIO)
 
 Art
