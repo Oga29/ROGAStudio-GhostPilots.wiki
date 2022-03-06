@@ -12,6 +12,7 @@ Ogylandy Yespagambetov: Coding, Management, UI&Design, CEO
 ### Group Photo
 
 
+![](https://media.discordapp.net/attachments/258661801749774336/950159624017936464/photo5271509917443932220.jpg?width=505&height=671)
 
 ### Index
 
