@@ -4,7 +4,7 @@
 
 [Design](https://github.com/Oga29/ROGAStudio-GhostPilots/wiki/Design)
 
-UI
+[UI](https://github.com/Oga29/ROGAStudio-GhostPilots/wiki/UI)
 
 Audio 
 
